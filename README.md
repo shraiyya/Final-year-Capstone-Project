@@ -85,3 +85,14 @@ The explainable AI methods like DeepSHAP provided insights into the sequence pat
 - Aanchal Tulsiani
 
 This project was carried out under the guidance of Dr. Leelavati Narlikar at IISER Pune as the final year capstone project for the students' Bachelor's degree in Computer Engineering from MKSSS's Cummins College of Engineering for Women, Pune.
+
+
+## Reproducing the research artifacts
+
+Start with [Deep Learning](Deep%20Learning/README.md) and the notebooks under `Statistical Methods/`. The project includes saved outputs and historical model files.
+
+The notebooks use Python, NumPy, pandas, scikit-learn, TensorFlow/Keras, and HDF5 data. Several cells reference Colab paths or external genomic datasets. Review those paths and dataset provenance before execution.
+
+There is no fully pinned environment or single end-to-end training command. The qualitative comparisons above are historical research claims, not new audit measurements. Reproducing them requires the original data splits, environment, and training runs.
+
+The repository is a research artifact, with no hosted prediction API, monitoring system, or production deployment. A useful next step is a versioned data manifest and a small deterministic evaluation fixture.
